@@ -1,0 +1,9 @@
+config:
+		target: "https://www.github.com/"
+		engines:
+				playwright: {}
+		processor: "./js-tests/artillery/login.js"
+
+scenarios:
+		- engine: playwright
+			function: "artilleryScript"
